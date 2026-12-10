@@ -1,16 +1,16 @@
 # Grok Scraper
 
-[![Grok Scraper by cloro](https://github.com/cloro-dev/grok-scraper/blob/main/grok-scraper-hero-image.png)](https://cloro.dev/grok/?utm_source=github)
+> **Grok scraper is discontinued.** grok.com now shows a sign-up wall to every logged-out visitor before the first answer. cloro gets answers through logged-out sessions, so it cannot get Grok answers. Requests to `/v1/monitor/grok` and async tasks with `taskType` `GROK` fail with a `400` (`MODEL_UNAVAILABLE`) and cost no credits. The [providers guide](https://cloro.com/docs/guides/providers#unsupported-providers) has the details.
 
-[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.dev/)
+[![Grok Scraper by cloro](https://github.com/cloro-dev/grok-scraper/blob/main/grok-scraper-hero-image.png)](https://cloro.com/grok/?utm_source=github)
 
-The [Grok scraper](https://cloro.dev/grok/?utm_source=github) by cloro returns Grok answers as structured JSON, with richer source metadata than the other AI surfaces: preview text, site name, author, favicon and image alongside the URL.
+[![cloro](https://img.shields.io/badge/Powered%20by-cloro-blue?style=for-the-badge)](https://cloro.com/)
 
-> **Grok scraper is discontinued.** grok.com now shows a sign-up wall to every logged-out visitor before the first answer. cloro gets answers through logged-out sessions, so it cannot get Grok answers. Requests to `/v1/monitor/grok` and async tasks with `taskType` `GROK` fail with a `400` (`MODEL_UNAVAILABLE`) and cost no credits. The [providers guide](https://cloro.dev/docs/guides/providers#unsupported-providers) has the details.
+The [Grok scraper](https://cloro.com/grok/?utm_source=github) by cloro returned Grok answers as structured JSON, with richer source metadata than the other AI surfaces: preview text, site name, author, favicon and image alongside the URL.
 
 ## How do you scrape Grok?
 
-1. Get an API key at [cloro.dev](https://cloro.dev/?utm_source=github&utm_medium=readme).
+1. Get an API key at [cloro.com](https://cloro.com/?utm_source=github&utm_medium=readme).
 2. POST a prompt to `https://api.cloro.dev/v1/monitor/grok`.
 3. Read the parsed fields from the JSON response.
 
@@ -45,7 +45,7 @@ curl -X POST https://api.cloro.dev/v1/monitor/grok \
   -d '{"prompt": "latest news on AI search regulation", "country": "US"}'
 ```
 
-Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.dev/docs/api-reference/endpoint/monitor-grok).
+Node.js and async/webhook examples are in the [endpoint documentation](https://cloro.com/docs/api-reference/endpoint/monitor-grok).
 
 ### Request parameters
 
@@ -93,7 +93,7 @@ Alongside `text` and `markdown`:
 
 The `creator` field is why this surface is worth tracking separately: it names the account behind a cited post, which no other engine exposes.
 
-Full field-level schemas are in the [endpoint reference](https://cloro.dev/docs/api-reference/endpoint/monitor-grok).
+Full field-level schemas are in the [endpoint reference](https://cloro.com/docs/api-reference/endpoint/monitor-grok).
 
 ## Use cases
 
@@ -118,17 +118,17 @@ cloro reads publicly visible responses. Check your own jurisdiction and terms.
 
 ### What is the recommended timeout?
 
-At least 5 minutes (300 seconds), as for every sync endpoint ([retries and cancellation](https://cloro.dev/docs/guides/error-handling#retries-and-cancellation)).
+At least 5 minutes (300 seconds), as for every sync endpoint ([retries and cancellation](https://cloro.com/docs/guides/error-handling#retries-and-cancellation)).
 
 ## Learn more
 
-- **Endpoint reference:** [cloro.dev/docs](https://cloro.dev/docs/api-reference/endpoint/monitor-grok)
-- **Product page:** [cloro.dev/grok](https://cloro.dev/grok/)
+- **Endpoint reference:** [cloro.com/docs](https://cloro.com/docs/api-reference/endpoint/monitor-grok)
+- **Product page:** [cloro.com/grok](https://cloro.com/grok/)
 
 ## Other cloro scrapers
 
-[AI Mode](https://cloro.dev/ai-mode/) · [AI Overview](https://cloro.dev/ai-overview/) · [ChatGPT](https://cloro.dev/chatgpt/) · [Gemini](https://cloro.dev/gemini/) · [Google Search](https://cloro.dev/google-search/) · [Google News](https://cloro.dev/google-news/)
+[AI Mode](https://cloro.com/ai-mode/) · [AI Overview](https://cloro.com/ai-overview/) · [ChatGPT](https://cloro.com/chatgpt/) · [Gemini](https://cloro.com/gemini/) · [Google Search](https://cloro.com/google-search/) · [Google News](https://cloro.com/google-news/)
 
 ## Contact us
 
-Questions or support: [ask the docs AI assistant](https://cloro.dev/docs/?assistant).
+Questions or support: [ask the docs AI assistant](https://cloro.com/docs/?assistant).
